@@ -35,10 +35,11 @@ I'm open to jobs and freelance projects.
 
 - Fully responsive design for mobile, tablet and desktop
 - Separate pages for design, development and brand identity
-- Project pages that load each project's GitHub README (text and screenshots) live
+- Project pages that load each development project's GitHub README, with a clear fallback when unavailable
+- Local Behance project visuals, including NutriMove's logo, campaign artwork, social creative and UI screens
 - Image lightbox for screenshots
 - Scroll animations and smooth hover effects
-- Working contact form with validation
+- Validated contact form that opens a prefilled email draft (the visitor sends it from their own email app)
 - Accessible navigation and keyboard focus styles
 
 ## Project Structure
@@ -53,15 +54,21 @@ site/
 ├── about.html
 ├── contact.html
 ├── css/
-│   └── style.css
+│   ├── style.css
+│   ├── tailwind.input.css
+│   └── tailwind.css
 ├── js/
 │   ├── app.js
-│   ├── data.js
-│   └── tw.js
+│   └── data.js
+├── package.json
+├── tailwind.config.js
 └── assets/
     ├── profile.jpg
     ├── projects/
+    │   ├── rhyvia/
+    │   └── krishok/
     └── brand/
+        └── nutrimove/
 ```
 
 ## Run Locally
@@ -73,10 +80,17 @@ git clone https://github.com/Trisa-debnath/<repository-name>.git
 cd <repository-name>
 ```
 
-2. Open the folder in VS Code.
-3. Install the **Live Server** extension, right-click `index.html` and choose **Open with Live Server**.
+2. Install the CSS build dependency and generate the production stylesheet:
 
-An internet connection is needed because React, Tailwind CSS, Bootstrap and the fonts load from CDNs.
+```bash
+npm install
+npm run build:css
+```
+
+3. Open the folder in VS Code.
+4. Install the **Live Server** extension, right-click `index.html` and choose **Open with Live Server**.
+
+An internet connection is needed because React, Bootstrap and the fonts load from CDNs. Rebuild the Tailwind stylesheet with `npm run build:css` when changing utility classes.
 
 ## Contact
 
