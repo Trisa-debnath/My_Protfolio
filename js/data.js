@@ -15,9 +15,8 @@ projects:[
  {label:"How it works",heading:"User Roles",groups:[{title:"Admin",text:"Manage platform data, users, departments, courses, teachers, students, payments and settings."},{title:"Teacher",text:"Manage assigned courses, create lessons, prepare exams, publish assignments, review submissions and evaluate students."},{title:"Student",text:"Enroll in courses, view lessons, take exams, submit assignments, make payments and access learning records."}]},
  {label:"Technology",heading:"Technology Stack",items:["Laravel 12","PHP 8.2+","MySQL or compatible relational database","Blade templates","Vite","React dependencies for frontend assets","Tailwind CSS","DOMPDF"]}
  ],
- sourceHeadingNote:"These section names and descriptions follow the repository's readme.md.",
  links:[["View code on GitHub","https://github.com/Trisa-debnath/edumaster"]]},
-{id:"ecommerce",type:"dev",repo:"e-commerce",kind:"Web development · Laravel",title:"E-commerce Store",
+{id:"ecommerce",type:"dev",repo:"e-commerce",kind:"Web development · Laravel",title:"E-commerce Store",cover:"assets/projects/ecommerce-store/cover.svg",
  summary:"A Laravel storefront with product discovery, orders, Stripe checkout and separate admin, vendor and customer areas.",
  about:"This Laravel application routes shoppers through product discovery and order checkout, while providing separate management areas for administrators, vendors and customers.",
  stack:["Laravel","PHP","Blade","MySQL","Stripe","CSS","JavaScript"],
@@ -30,9 +29,8 @@ projects:[
  {label:"How it works",heading:"Shopping and role workflows",groups:[{title:"Customer",text:"Browse category listings, open a product, proceed with an order, complete the Stripe flow and review order history from the account area."},{title:"Vendor",text:"Use the protected vendor area to manage products and stores."},{title:"Administrator",text:"Use verified admin routes to manage users, stores, orders, product categories, subcategories, products and discounts."}]},
  {label:"Technology",heading:"GitHub language breakdown",items:["PHP","Blade","CSS","JavaScript","Dockerfile"]}
  ],
- sourceHeadingNote:"The public GitHub README contains the default Laravel framework guide, so these details are based on the repository's route/controller structure.",
  links:[["View code on GitHub","https://github.com/Trisa-debnath/e-commerce"]]},
-{id:"ecommerce-pro",type:"dev",repo:"ecommerce_pro",kind:"Web development · E-commerce",title:"Ecommerce Pro",
+{id:"ecommerce-pro",type:"dev",repo:"ecommerce_pro",kind:"Web development · E-commerce",title:"E-commerce Pro",
  summary:"A Laravel storefront with product discovery, cart and checkout, customer accounts and an admin dashboard.",
  about:"Ecommerce Pro is a full-stack store with product browsing, cart and checkout flows, authentication, and an admin dashboard for managing catalog and orders.",
  stack:["Laravel 11","PHP 8.2+","Livewire 4","Livewire Volt","Blade","Tailwind CSS","Bootstrap","MySQL / SQLite"],
@@ -46,7 +44,6 @@ projects:[
  {label:"How it works",heading:"Important Routes",groups:[{title:"Browse and select",text:"Customers browse the storefront, search or filter products, open product details and add items to a session-based cart."},{title:"Checkout and order",text:"Authenticated customers continue through checkout, select a payment method, create an order and reach an order-success page."},{title:"Manage the store",text:"Admin routes manage categories, subcategories, products, orders, payment status and testimonials."}]},
  {label:"Technology",heading:"Tech Stack",items:["PHP 8.2+","Laravel 11","Laravel Breeze","Livewire 4 and Livewire Volt","Blade templates","Tailwind CSS and Bootstrap","Alpine.js, Vite, Axios and jQuery","MySQL or SQLite","Pest, PHPUnit and Laravel Pint"]}
  ],
- sourceHeadingNote:"These headings and project facts follow the repository README; screenshot captions are taken from its Project Preview image labels.",
  links:[["View code on GitHub","https://github.com/Trisa-debnath/ecommerce_pro"]]},
 {id:"erp",type:"dev",repo:"ERP-constraction",kind:"Web development · Construction ERP",title:"BuildAxis Construction ERP",
  summary:"A construction ERP for coordinating project sites, workforce, materials, equipment, approvals and reporting.",
@@ -61,9 +58,8 @@ projects:[
  {label:"How it works",heading:"Operational workflows",groups:[{title:"Plan and oversee",text:"Create projects and sites, then monitor status, budget, approvals and work progress from dashboard summaries."},{title:"Coordinate resources",text:"Assign workforce and equipment to sites, record attendance, track inventory and request or transfer materials."},{title:"Report and approve",text:"Submit progress reports with attachments for review, manage approvals and produce site/project, cost and operational reports."}]},
  {label:"Technology",heading:"Technology Stack",items:["PHP 8.2+ and Laravel 12","Vite and Laravel Vite Plugin","Tailwind CSS 4","JavaScript, Axios and SweetAlert2","Laravel authentication and Sanctum","Spatie Laravel Permission","DomPDF and Maatwebsite Excel","Laravel-supported relational database"]}
  ],
- sourceHeadingNote:"Feature names, technology and screenshot captions are based on the BuildAxis README.",
  links:[["View code on GitHub","https://github.com/Trisa-debnath/ERP-constraction"]]},
-{id:"student-management",type:"dev",repo:"student_management_system",kind:"Web development · Student management",title:"Student Management System",
+{id:"student-management",type:"dev",repo:"student_management_system",kind:"Web development · Student management",title:"Student Management System",cover:"assets/projects/student-management/cover.svg",
  summary:"A Laravel application for maintaining student, teacher, subject, course, batch, enrollment and payment records.",
  about:"A CRUD-based student and academic record system with connected student, course, batch, enrollment and payment workflows.",
  stack:["Laravel","PHP","Blade","JavaScript","MySQL"],
@@ -76,7 +72,6 @@ projects:[
  {label:"How it works",heading:"Record workflows",groups:[{title:"Set up academic records",text:"Create teachers, subjects, courses and batches before adding student enrollments."},{title:"Manage students",text:"Create student records, then open a record to review, edit or remove it."},{title:"Enroll and record payments",text:"Create an enrollment linked to a student and batch with its enrollment number, join date and fee; then record payments against that enrollment."}]},
  {label:"Technology",heading:"GitHub language breakdown",items:["PHP","Blade","JavaScript","Laravel","MySQL"]}
  ],
- sourceHeadingNote:"The public GitHub README is still the Laravel starter template. Project details are based on the repository's routes, controllers and migrations.",
  links:[["View code on GitHub","https://github.com/Trisa-debnath/student_management_system"]]},
 {id:"rhyvia",type:"ux",cover:"assets/projects/rhyvia/cover.webp",kind:"UI/UX design · Mobile app",title:"Rhyvia Fitness App",
  summary:"A fitness and wellness app bringing workouts, nutrition and progress tracking into one experience.",
